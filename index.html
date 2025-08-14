@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Free Robux Gia Khang</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #00b894, #0984e3);
+      color: white;
+      text-align: center;
+      padding: 50px;
+    }
+    .container {
+      background: rgba(0, 0, 0, 0.4);
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 400px;
+      margin: auto;
+    }
+    input[type="text"], select {
+      width: 90%;
+      padding: 10px;
+      margin: 15px 0;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+    button {
+      background-color: #00cec9;
+      color: white;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #00b894;
+    }
+    #robux-image {
+      display: none;
+      margin-top: 20px;
+      border-radius: 10px;
+      max-width: 100%;
+    }
+    #robuxSelect {
+      display: none; /* Ẩn mặc định */
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎁 FREE ROBUX - GIA KHANG 🎁</h1>
+    <p>Tặng Robux miễn phí cho anh em uy tín</p>
+
+    <form onsubmit="handleSubmit(event)">
+      <input type="text" id="username" placeholder="Nhập username Roblox" required><br>
+
+      <!-- Nút hiện số Robux -->
+      <button type="button" onclick="hienRobux()">Số Robux</button><br>
+
+      <!-- Danh sách Robux -->
+      <select id="robuxSelect" required>
+        <option value="">-- Chọn số Robux --</option>
+        <option value="40">40 Robux</option>
+        <option value="80">80 Robux</option>
+        <option value="200">200 Robux</option>
+        <option value="400">400 Robux</option>
+        <option value="800">800 Robux</option>
+        <option value="1700">1700 Robux</option>
+        <option value="4500">4500 Robux</option>
+      </select><br>
+
+      <button type="submit">Nhận Robux</button>
+    </form>
+
+    <img id="robux-image" src="https://cdn.discordapp.com/attachments/1139535665835540653/1405519513105076324/ChatGPT_Image_18_36_05_14_thg_8_2025.png?ex=689f1f8d&is=689dce0d&hm=76ddec1a602aee9a00a1c74dbae4f7fe0a8a5a5e5eef44678cb584875f78befd&" alt="Robux đã gửi">
+
+    <p style="font-size: 14px; margin-top: 20px;">*Lưu ý: Sau khi bấm nút, bạn sẽ nhận được Robux trong 24h!</p>
+  </div>
+
+  <script>
+    function hienRobux() {
+      document.getElementById("robuxSelect").style.display = "block";
+    }
+
+    function handleSubmit(event) {
+      event.preventDefault();
+      const username = document.getElementById("username").value;
+      const robuxAmount = document.getElementById("robuxSelect").value;
+      const image = document.getElementById("robux-image");
+
+      if(username.trim() === "" || robuxAmount === "") {
+        alert("Vui lòng nhập username và chọn số Robux!");
+      } else {
+        alert(`Bạn đã chọn ${robuxAmount} Robux cho tài khoản "${username}"`);
+        image.style.display = "block";
+        image.scrollIntoView({ behavior: "smooth" });
+      }
+    }
+  </script>
+
+</body>
+</html>
